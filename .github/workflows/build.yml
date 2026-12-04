@@ -31,7 +31,7 @@ jobs:
       # runs on. IntelliJ Platform 253 needs 21 - keep this in step with the local
       # JDK rather than letting the runner's default decide.
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: 21
