@@ -37,7 +37,7 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       # The Plugin Verifier pulls the bundled plugins of the IDE it verifies against
       # (~1 GB) into ~/.pluginVerifier, which is outside everything setup-gradle
