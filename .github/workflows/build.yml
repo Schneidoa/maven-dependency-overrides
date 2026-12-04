@@ -45,7 +45,7 @@ jobs:
       # covered by that. A stale entry only costs a re-download of what's missing,
       # so restore-keys matching loosely is the right trade here.
       - name: Cache Plugin Verifier downloads
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.pluginVerifier
           key: plugin-verifier-${{ runner.os }}-${{ hashFiles('build.gradle.kts', 'gradle.properties') }}
