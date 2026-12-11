@@ -4,7 +4,7 @@ rootProject.name = "maven-dependency-overrides"
 
 pluginManagement {
     plugins {
-        id("org.jetbrains.kotlin.jvm") version "2.3.20"
+        id("org.jetbrains.kotlin.jvm") version "2.5.0"
         id("org.jetbrains.changelog") version "2.5.0"
     }
 }
